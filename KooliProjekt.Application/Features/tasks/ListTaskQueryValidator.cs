@@ -5,7 +5,7 @@ using FluentValidation;
 
 namespace KooliProjekt.Application.Features.tasks
 {
-    public class ListTaskQueryValidator : AbstractValidator<ListTaskQuery>
+    public class ListTaskQueryValidator : AbstractValidator<ListTasksQuery>
     {
         public ListTaskQueryValidator()
         {
