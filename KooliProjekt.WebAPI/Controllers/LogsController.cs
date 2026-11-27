@@ -60,6 +60,4 @@ namespace KooliProjekt.WebAPI.Controllers
         }
     }
 }
-    }
-}
 
