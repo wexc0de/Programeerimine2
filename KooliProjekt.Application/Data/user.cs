@@ -16,6 +16,8 @@ namespace KooliProjekt.Application.Data
 		[Required]
         [StringLength(100)]
         public string password { get; set; }
+        [Required]
+        public bool IsAdmin { get; set; }
 
         [Required]
         [StringLength(100)]

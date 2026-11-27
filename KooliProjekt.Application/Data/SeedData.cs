@@ -1,4 +1,5 @@
-﻿using System;
+﻿using KooliProjekt.Application.Authentication;
+using System;
 using System.Collections.Generic;
 using System.Linq;
 
@@ -21,46 +22,46 @@ namespace KooliProjekt.Application.Data
 				return;
 			}
 
-			var users = new List<user>
-			{
-				new user { name = "Mari Tamm", email = "mari.tamm@example.com", password = "DemoPass!2026-01" },
-				new user { name = "Jaan Kask", email = "jaan.kask@example.com", password = "DemoPass!2026-02" },
-				new user { name = "Liis Saar", email = "liis.saar@example.com", password = "DemoPass!2026-03" },
-				new user { name = "Karl Mägi", email = "karl.magi@example.com", password = "DemoPass!2026-04" },
-				new user { name = "Anna Pärn", email = "anna.parn@example.com", password = "DemoPass!2026-05" },
-				new user { name = "Martin Sepp", email = "martin.sepp@example.com", password = "DemoPass!2026-06" },
-				new user { name = "Kertu Kivi", email = "kertu.kivi@example.com", password = "DemoPass!2026-07" },
-				new user { name = "Rasmus Vaher", email = "rasmus.vaher@example.com", password = "DemoPass!2026-08" },
-				new user { name = "Laura Kuusk", email = "laura.kuusk@example.com", password = "DemoPass!2026-09" },
-				new user { name = "Markus Oja", email = "markus.oja@example.com", password = "DemoPass!2026-10" },
-				new user { name = "Kristiina Ilves", email = "kristiina.ilves@example.com", password = "DemoPass!2026-11" },
-				new user { name = "Andres Lepp", email = "andres.lepp@example.com", password = "DemoPass!2026-12" },
-				new user { name = "Grete Raud", email = "grete.raud@example.com", password = "DemoPass!2026-13" },
-				new user { name = "Mihkel Lill", email = "mihkel.lill@example.com", password = "DemoPass!2026-14" },
-				new user { name = "Eliise Põld", email = "eliise.pold@example.com", password = "DemoPass!2026-15" },
-				new user { name = "Siim Mets", email = "siim.mets@example.com", password = "DemoPass!2026-16" },
-				new user { name = "Triin Järv", email = "triin.jarv@example.com", password = "DemoPass!2026-17" },
-				new user { name = "Kevin Toom", email = "kevin.toom@example.com", password = "DemoPass!2026-18" },
-				new user { name = "Sandra Sild", email = "sandra.sild@example.com", password = "DemoPass!2026-19" },
-				new user { name = "Erik Rebane", email = "erik.rebane@example.com", password = "DemoPass!2026-20" },
-				new user { name = "Helena Kalda", email = "helena.kalda@example.com", password = "DemoPass!2026-21" },
-				new user { name = "Robin Aas", email = "robin.aas@example.com", password = "DemoPass!2026-22" },
-				new user { name = "Kadri Kukk", email = "kadri.kukk@example.com", password = "DemoPass!2026-23" },
-				new user { name = "Taavi Rätsep", email = "taavi.ratsep@example.com", password = "DemoPass!2026-24" },
-				new user { name = "Merilin Koppel", email = "merilin.koppel@example.com", password = "DemoPass!2026-25" },
-				new user { name = "Priit Hallik", email = "priit.hallik@example.com", password = "DemoPass!2026-26" },
-				new user { name = "Sofia Nurm", email = "sofia.nurm@example.com", password = "DemoPass!2026-27" },
-				new user { name = "Oliver Roos", email = "oliver.roos@example.com", password = "DemoPass!2026-28" },
-				new user { name = "Johanna Paju", email = "johanna.paju@example.com", password = "DemoPass!2026-29" },
-				new user { name = "Rainer Teder", email = "rainer.teder@example.com", password = "DemoPass!2026-30" },
-				new user { name = "Birgit Vool", email = "birgit.vool@example.com", password = "DemoPass!2026-31" },
-				new user { name = "Hendrik Aavik", email = "hendrik.aavik@example.com", password = "DemoPass!2026-32" },
-				new user { name = "Mirjam Kaar", email = "mirjam.kaar@example.com", password = "DemoPass!2026-33" },
-				new user { name = "Artur Sokk", email = "artur.sokk@example.com", password = "DemoPass!2026-34" },
-				new user { name = "Evelin Rand", email = "evelin.rand@example.com", password = "DemoPass!2026-35" }
-			};
+            var users = new List<user>
+{
+    new user { name = "Mari Tamm", email = "mari.tamm@example.com", password = PasswordHelper.Hash("Mari@2026!A1") },
+    new user { name = "Jaan Kask", email = "jaan.kask@example.com", password = PasswordHelper.Hash("Jaan@2026!B2") },
+    new user { name = "Liis Saar", email = "liis.saar@example.com", password = PasswordHelper.Hash("Liis@2026!C3") },
+    new user { name = "Karl Mägi", email = "karl.magi@example.com", password = PasswordHelper.Hash("Karl@2026!D4") },
+    new user { name = "Anna Pärn", email = "anna.parn@example.com", password = PasswordHelper.Hash("Anna@2026!E5") },
+    new user { name = "Martin Sepp", email = "martin.sepp@example.com", password = PasswordHelper.Hash("Martin@2026!F6") },
+    new user { name = "Kertu Kivi", email = "kertu.kivi@example.com", password = PasswordHelper.Hash("Kertu@2026!G7") },
+    new user { name = "Rasmus Vaher", email = "rasmus.vaher@example.com", password = PasswordHelper.Hash("Rasmus@2026!H8") },
+    new user { name = "Laura Kuusk", email = "laura.kuusk@example.com", password = PasswordHelper.Hash("Laura@2026!I9") },
+    new user { name = "Markus Oja", email = "markus.oja@example.com", password = PasswordHelper.Hash("Markus@2026!J1") },
+    new user { name = "Kristiina Ilves", email = "kristiina.ilves@example.com", password = PasswordHelper.Hash("Kristiina@2026!K2") },
+    new user { name = "Andres Lepp", email = "andres.lepp@example.com", password = PasswordHelper.Hash("Andres@2026!L3") },
+    new user { name = "Grete Raud", email = "grete.raud@example.com", password = PasswordHelper.Hash("Grete@2026!M4") },
+    new user { name = "Mihkel Lill", email = "mihkel.lill@example.com", password = PasswordHelper.Hash("Mihkel@2026!N5") },
+    new user { name = "Eliise Põld", email = "eliise.pold@example.com", password = PasswordHelper.Hash("Eliise@2026!O6") },
+    new user { name = "Siim Mets", email = "siim.mets@example.com", password = PasswordHelper.Hash("Siim@2026!P7") },
+    new user { name = "Triin Järv", email = "triin.jarv@example.com", password = PasswordHelper.Hash("Triin@2026!Q8") },
+    new user { name = "Kevin Toom", email = "kevin.toom@example.com", password = PasswordHelper.Hash("Kevin@2026!R9") },
+    new user { name = "Sandra Sild", email = "sandra.sild@example.com", password = PasswordHelper.Hash("Sandra@2026!S1") },
+    new user { name = "Erik Rebane", email = "erik.rebane@example.com", password = PasswordHelper.Hash("Erik@2026!T2") },
+    new user { name = "Helena Kalda", email = "helena.kalda@example.com", password = PasswordHelper.Hash("Helena@2026!U3") },
+    new user { name = "Robin Aas", email = "robin.aas@example.com", password = PasswordHelper.Hash("Robin@2026!V4") },
+    new user { name = "Kadri Kukk", email = "kadri.kukk@example.com", password = PasswordHelper.Hash("Kadri@2026!W5") },
+    new user { name = "Taavi Rätsep", email = "taavi.ratsep@example.com", password = PasswordHelper.Hash("Taavi@2026!X6") },
+    new user { name = "Merilin Koppel", email = "merilin.koppel@example.com", password = PasswordHelper.Hash("Merilin@2026!Y7") },
+    new user { name = "Priit Hallik", email = "priit.hallik@example.com", password = PasswordHelper.Hash("Priit@2026!Z8") },
+    new user { name = "Sofia Nurm", email = "sofia.nurm@example.com", password = PasswordHelper.Hash("Sofia@2026!A9") },
+    new user { name = "Oliver Roos", email = "oliver.roos@example.com", password = PasswordHelper.Hash("Oliver@2026!B1") },
+    new user { name = "Johanna Paju", email = "johanna.paju@example.com", password = PasswordHelper.Hash("Johanna@2026!C2") },
+    new user { name = "Rainer Teder", email = "rainer.teder@example.com", password = PasswordHelper.Hash("Rainer@2026!D3") },
+    new user { name = "Birgit Vool", email = "birgit.vool@example.com", password = PasswordHelper.Hash("Birgit@2026!E4") },
+    new user { name = "Hendrik Aavik", email = "hendrik.aavik@example.com", password = PasswordHelper.Hash("Hendrik@2026!F5") },
+    new user { name = "Mirjam Kaar", email = "mirjam.kaar@example.com", password = PasswordHelper.Hash("Mirjam@2026!G6") },
+    new user { name = "Artur Sokk", email = "artur.sokk@example.com", password = PasswordHelper.Hash("Artur@2026!H7") },
+    new user { name = "Evelin Rand", email = "evelin.rand@example.com", password = PasswordHelper.Hash("Evelin@2026!I8") }
+};
 
-			context.Set<user>().AddRange(users);
+            context.Set<user>().AddRange(users);
 			context.SaveChanges();
 		}
 

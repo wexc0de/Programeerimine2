@@ -42,7 +42,6 @@ namespace KooliProjekt.WebAPI
             {
                 throw new Exception("JWT configuration section is missing in appsettings.json.");
             }
-            var jwtKey = Encoding.UTF8.GetBytes(jwtSection["Key"]);
 
             builder.Services.AddAuthentication(options =>
             {
@@ -56,7 +55,7 @@ namespace KooliProjekt.WebAPI
                 options.TokenValidationParameters = new TokenValidationParameters
                 {
                     ValidateIssuerSigningKey = true,
-                    IssuerSigningKey = new SymmetricSecurityKey(jwtKey),
+                    IssuerSigningKey = new SymmetricSecurityKey(jwtkey),
                     ValidateIssuer = true,
                     ValidIssuer = jwtSection["Issuer"],
                     ValidateAudience = true,
