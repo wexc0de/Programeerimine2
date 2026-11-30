@@ -1,10 +1,15 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Text;
+﻿using FluentValidation;
+using KooliProjekt.Application.Data;
 
 namespace KooliProjekt.Application.Features.projects
 {
-    internal class GetProjectQueryValidator
-    {
-    }
+	public class GetProjectQueryValidator : AbstractValidator<GetProjectQuery>
+	{
+		public GetProjectQueryValidator(ApplicationDbContext dbContext)
+		{
+			RuleFor(x => x.Id)
+				.GreaterThan(0)
+				.WithMessage("Id must be greater than 0.");
+		}
+	}
 }

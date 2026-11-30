@@ -43,7 +43,9 @@ namespace KooliProjekt.WebAPI
                 throw new Exception("JWT configuration section is missing in appsettings.json.");
             }
 
-            builder.Services.AddAuthentication(options =>
+			var jwtkey = Encoding.UTF8.GetBytes(builder.Configuration["Jwt:Key"]);
+
+			builder.Services.AddAuthentication(options =>
             {
                 options.DefaultAuthenticateScheme = JwtBearerDefaults.AuthenticationScheme;
                 options.DefaultChallengeScheme = JwtBearerDefaults.AuthenticationScheme;
